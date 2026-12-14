@@ -1,0 +1,65 @@
+{
+  "cases": [
+    {
+      "authority_invalidated": 1,
+      "authority_renewal_required": true,
+      "automatic_retry": false,
+      "classification": "NO_COMMITTED_EXECUTION",
+      "point": "BEFORE_CONSUMPTION",
+      "replay_decision": "ABORT",
+      "replay_reason": "AUTHORITY_RECOVERY_REVOKED",
+      "selected_snapshot": "ACTIVE"
+    },
+    {
+      "authority_invalidated": 1,
+      "authority_renewal_required": true,
+      "automatic_retry": false,
+      "classification": "NO_COMMITTED_EXECUTION",
+      "point": "BEFORE_AUTHORITY_COMMIT",
+      "replay_decision": "ABORT",
+      "replay_reason": "AUTHORITY_RECOVERY_REVOKED",
+      "selected_snapshot": "ACTIVE"
+    },
+    {
+      "authority_invalidated": 0,
+      "authority_renewal_required": true,
+      "automatic_retry": false,
+      "classification": "EFFECT_NOT_OBSERVED",
+      "point": "AFTER_AUTHORITY_COMMIT",
+      "replay_decision": "ABORT",
+      "replay_reason": "AUTHORITY_CONSUMED",
+      "selected_snapshot": "ACTIVE"
+    },
+    {
+      "authority_invalidated": 0,
+      "authority_renewal_required": true,
+      "automatic_retry": false,
+      "classification": "EFFECT_NOT_OBSERVED",
+      "point": "BEFORE_EFFECT",
+      "replay_decision": "ABORT",
+      "replay_reason": "AUTHORITY_CONSUMED",
+      "selected_snapshot": "ACTIVE"
+    },
+    {
+      "authority_invalidated": 0,
+      "authority_renewal_required": true,
+      "automatic_retry": false,
+      "classification": "EFFECT_PRESENT_UNRECONCILED",
+      "point": "AFTER_EFFECT",
+      "replay_decision": "ABORT",
+      "replay_reason": "AUTHORITY_CONSUMED",
+      "selected_snapshot": "ACTIVE"
+    },
+    {
+      "authority_invalidated": 0,
+      "authority_renewal_required": true,
+      "automatic_retry": false,
+      "classification": "COMPLETION_RECONCILED",
+      "point": "AFTER_COMPLETION",
+      "replay_decision": "ABORT",
+      "replay_reason": "AUTHORITY_CONSUMED",
+      "selected_snapshot": "ACTIVE"
+    }
+  ],
+  "original_sha256": "37202be2a3a4f28e9de84647f729e94b81d590480405c51bbfc559532cb5fa6a"
+}
